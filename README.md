@@ -24,7 +24,7 @@ Each model is evaluated using:
 
 ## Purpose of the Lab
 
-The purpose of this lab is to apply a variety of regression techniques—both basic and regularized—to a real dataset and compare their performance.  
+The purpose of this lab is to apply a variety of regression techniques both basic and regularized to a real dataset and compare their performance.  
 Particular emphasis is placed on:
 
 - Understanding the effect of using one feature vs. multiple features  
